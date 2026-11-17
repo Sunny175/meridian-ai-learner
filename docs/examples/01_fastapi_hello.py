@@ -21,7 +21,7 @@ class OrderRequest(BaseModel):
     item: str
     quantity: int = Field(gt=0, description="Must be greater than zero")
 
-
+ 
 class OrderResponse(BaseModel):
     message: str
     total_items: int

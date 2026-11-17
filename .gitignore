@@ -225,6 +225,7 @@ frontend/dist/
 # Sensitive
 .env
 credentials/
+.vscode/
 
 # Force inclusion of frontend source files that might be caught by broad rules
 !frontend/src/lib/
